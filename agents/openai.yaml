@@ -1,0 +1,6 @@
+interface:
+  display_name: "Citation RIS Downloader"
+  short_description: "Download and audit native RIS files for EndNote"
+  default_prompt: "Use $citation-ris-downloader to download native RIS citation files for these papers and mark any records that lack publisher or DOI-native RIS."
+policy:
+  allow_implicit_invocation: true
